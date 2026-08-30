@@ -1,0 +1,21 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Harjoitus1Application",
+            "request": "launch",
+            "mainClass": "syksy26.harjoitus1.Harjoitus1Application",
+            "projectName": "harjoitus1"
+        },
+        {
+            "type": "java",
+            "name": "Spring Boot-EkademoApplication<ekademo>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "syksy26.ekademo.EkademoApplication",
+            "projectName": "ekademo",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
